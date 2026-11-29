@@ -355,3 +355,69 @@ Received Import Request.
 Start importing Assets/GPlanner.cs using Guid(de29deaca8121854e8185aad9e61eb1e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '18765730f7a8ea9f8395d337783b5594') in 0.0174259 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
 
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 2.30 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6642 unused Assets / (2.2 MB). Loaded Objects now: 7475.
+Memory consumption went from 164.3 MB to 162.1 MB.
+Total: 20.508000 ms (FindLiveObjects: 1.964200 ms CreateObjectMapping: 1.431600 ms MarkObjects: 13.074600 ms  DeleteObjects: 4.035900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 281.409428 seconds.
+  path: Assets/BasicWorkingHospital/NavMesh-NavMeshManager.asset
+  artifactKey: Guid(42d66abebb88642f0ac544dd5b92d107) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/BasicWorkingHospital/NavMesh-NavMeshManager.asset using Guid(42d66abebb88642f0ac544dd5b92d107) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4edcfa9280c153ba9457b179257c6b22') in 0.0620766 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 3.872116 seconds.
+  path: Assets/Settings/Mobile_RPAsset.asset
+  artifactKey: Guid(5e6cbd92db86f4b18aec3ed561671858) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Settings/Mobile_RPAsset.asset using Guid(5e6cbd92db86f4b18aec3ed561671858) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4f72d667b303dfb429e5dcf2797d7d7c') in 0.0093482 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/Settings/UniversalRenderPipelineGlobalSettings.asset
+  artifactKey: Guid(18dc0cd2c080841dea60987a38ce93fa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Settings/UniversalRenderPipelineGlobalSettings.asset using Guid(18dc0cd2c080841dea60987a38ce93fa) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5edc072c1ebe0b4257478b82c3be0753') in 0.0014104 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000071 seconds.
+  path: Assets/Settings/SampleSceneProfile.asset
+  artifactKey: Guid(10fc4df2da32a41aaa32d77bc913491c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Settings/SampleSceneProfile.asset using Guid(10fc4df2da32a41aaa32d77bc913491c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b72c935079ba95563e246d02d57d535f') in 0.0019532 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 1.93 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6642 unused Assets / (4.4 MB). Loaded Objects now: 7476.
+Memory consumption went from 164.4 MB to 160.0 MB.
+Total: 17.440900 ms (FindLiveObjects: 1.426200 ms CreateObjectMapping: 1.584500 ms MarkObjects: 10.220100 ms  DeleteObjects: 4.208700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 2.10 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6642 unused Assets / (2.3 MB). Loaded Objects now: 7476.
+Memory consumption went from 167.0 MB to 164.8 MB.
+Total: 16.440400 ms (FindLiveObjects: 1.454500 ms CreateObjectMapping: 0.703100 ms MarkObjects: 9.808600 ms  DeleteObjects: 4.465600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0
