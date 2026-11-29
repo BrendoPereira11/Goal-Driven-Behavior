@@ -3753,3 +3753,21 @@ Received Import Request.
 Start importing Assets/GAction.cs using Guid(57eaa11bcab135349ae72a4729fd441f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7428616111899c69e987972ae08d60c2') in 0.0041058 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
 
+========================================================================
+Received Import Request.
+  Time since last request: 1619.060454 seconds.
+  path: Assets/GAgent.cs
+  artifactKey: Guid(0cf8eda3f12359f4ca8f4c07298d6650) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GAgent.cs using Guid(0cf8eda3f12359f4ca8f4c07298d6650) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b359d1c464005ff50b0129f4b8933a9e') in 0.0029808 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 6.79 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6634 unused Assets / (2.8 MB). Loaded Objects now: 7488.
+Memory consumption went from 165.0 MB to 162.2 MB.
+Total: 85.302800 ms (FindLiveObjects: 6.541200 ms CreateObjectMapping: 1.672200 ms MarkObjects: 72.000700 ms  DeleteObjects: 5.085700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
